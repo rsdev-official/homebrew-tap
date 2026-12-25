@@ -19,9 +19,19 @@ cask "zept" do
 
   app "Zept.app"
 
-  zap trash: [
-    "~/Library/Application Support/Zept",
-    "~/Library/Logs/Zept",
-    "~/Library/WebKit/com.zept.desktop",
-  ]
+  zap launchctl: [
+        "com.zept.menubar",
+        "com.zept.watchfolders.helper",
+      ],
+      quit:      "com.zept.desktop",
+      trash:     [
+        "~/Library/Application Support/Zept",
+        "~/Library/Caches/com.zept.desktop",
+        "~/Library/Caches/zept-speech",
+        "~/Library/HTTPStorages/com.zept.desktop",
+        "~/Library/Logs/Zept",
+        "~/Library/Preferences/com.zept.desktop.plist",
+        "~/Library/Saved Application State/com.zept.desktop.savedState",
+        "~/Library/WebKit/com.zept.desktop",
+      ]
 end
