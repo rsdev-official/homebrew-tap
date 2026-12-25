@@ -1,6 +1,6 @@
 cask "zept" do
-  version "2.1.2"
-  sha256 "2e08b5e623eb792dbe37e28251edc0b2ead0cc43847f082c8d391d12d61c5af9"
+  version "2.1.3"
+  sha256 "bc71bc2bfe3b5fbf8c604f40cf49fa488ed5c835d2c4392eb2a279c0a5a82fc5"
 
   url "https://github.com/rsdev-official/zept/releases/download/v#{version}/Zept_#{version}_aarch64.dmg",
       verified: "github.com/rsdev-official/zept/"
